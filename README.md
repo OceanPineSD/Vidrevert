@@ -1,3 +1,6 @@
+> **Vidrevert** is an independent copy of [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video), kept under the same Apache-2.0 license.
+> Based on JuneYaooo/rea-video. Not affiliated with or endorsed by the original project. Changes from upstream are listed in [CHANGES.md](CHANGES.md).
+
 <div align="center">
 
 <picture>
